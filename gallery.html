@@ -15,35 +15,22 @@
         <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
         <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
         <style>
-            .gallery-item {
-                opacity: 0;
-                animation: fadeInGallery 0.6s ease-in forwards;
+            /* Keep gallery thumbnails visible; pagination controls visibility. */
+            #gallery-row .gallery-item {
+                opacity: 1 !important;
+                transform: none !important;
+                animation: none !important;
             }
-            .gallery-item.d-none {
+            #gallery-row .gallery-item img {
+                display: block !important;
+                width: 100%;
+                height: auto;
+                visibility: visible !important;
+                opacity: 1 !important;
+            }
+            #gallery-row .gallery-item.d-none {
                 display: none !important;
             }
-            @keyframes fadeInGallery {
-                from {
-                    opacity: 0;
-                    transform: translateY(20px) scale(0.95);
-                }
-                to {
-                    opacity: 1;
-                    transform: translateY(0) scale(1);
-                }
-            }
-            .gallery-item:nth-child(1) { animation-delay: 0.05s; }
-            .gallery-item:nth-child(2) { animation-delay: 0.1s; }
-            .gallery-item:nth-child(3) { animation-delay: 0.15s; }
-            .gallery-item:nth-child(4) { animation-delay: 0.2s; }
-            .gallery-item:nth-child(5) { animation-delay: 0.25s; }
-            .gallery-item:nth-child(6) { animation-delay: 0.3s; }
-            .gallery-item:nth-child(7) { animation-delay: 0.35s; }
-            .gallery-item:nth-child(8) { animation-delay: 0.4s; }
-            .gallery-item:nth-child(9) { animation-delay: 0.45s; }
-            .gallery-item:nth-child(10) { animation-delay: 0.5s; }
-            .gallery-item:nth-child(11) { animation-delay: 0.55s; }
-            .gallery-item:nth-child(12) { animation-delay: 0.6s; }
         </style>
     </head>
     <body class="bg-white">
@@ -98,46 +85,46 @@
         <div class="row" id="gallery-row">
             <div class="col-md-4 mb-4 gallery-item">
                 <a href="assets/images/blog/Director_RTC_distributes_Hygiene_Products.jpg" data-lightbox="gallery-group">
-                    <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_01.jpg" alt="Community activity 1">
+                    <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/Director_RTC_distributes_Hygiene_Products.jpg" alt="Community activity 1">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/Kitojo.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_02.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_02.jpg" alt="Community activity 2">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/Nyakatugunda.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_03.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_03.jpg" alt="Community activity 3">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/RTC_Director.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_04.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_04.jpg" alt="Community activity 4">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/Rainwater_Harvesting_Tank 2.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_05.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_05.jpg" alt="Community activity 5">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/Reusable_Sanitary_Pads_from_RTC.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_06.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_06.jpg" alt="Community activity 6">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/hygiene_supplies_from_RTC.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_07.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_07.jpg" alt="Community activity 7">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/sanitary_supplies.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_08.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_08.jpg" alt="Community activity 8">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/school.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_09.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_09.jpg" alt="Community activity 9">
                 </a>
             </div>
@@ -147,47 +134,47 @@
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/school2.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_11.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_11.jpg" alt="Community activity 11">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/school_children.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_12.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_12.jpg" alt="Community activity 12">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/school_children2.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_13.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_13.jpg" alt="Community activity 13">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/school_children4.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_14.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_14.jpg" alt="Community activity 14">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/school_children5.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_15.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_15.jpg" alt="Community activity 15">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/school_children6.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_16.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_16.jpg" alt="Community activity 16">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/school_supplies.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_17.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_17.jpg" alt="Community activity 17">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/second_tank_Nyakatugunda.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_18.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_18.jpg" alt="Community activity 18">
                 </a>
             </div>
             <div class="col-md-4 mb-4 gallery-item">
-                <a href="assets/images/blog/water_tank.jpg" data-lightbox="gallery-group">
+                <a href="assets/images/blog/gallery_19.jpg" data-lightbox="gallery-group">
                     <img class="p-2 bg-white shadow-md img-fluid" src="assets/images/blog/gallery_19.jpg" alt="Community activity 19">
                 </a>
             </div>
@@ -435,10 +422,8 @@
                 var start = (currentPage - 1) * itemsPerPage;
                 var end = start + itemsPerPage;
 
-                $items.stop(true, true).hide().addClass('d-none');
-                $items.slice(start, end).removeClass('d-none').each(function(index) {
-                    $(this).delay(index * 30).fadeIn(300);
-                });
+                $items.stop(true, true).addClass('d-none').hide();
+                $items.slice(start, end).removeClass('d-none').show();
 
                 $nav.find('.page-item').removeClass('active');
                 $nav.find('.page-link[data-page="' + currentPage + '"]')
